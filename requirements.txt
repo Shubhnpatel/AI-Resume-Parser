@@ -1,0 +1,14 @@
+pandas
+scikit-learn
+nltk
+spacy
+flask
+streamlit
+docker
+pyyaml
+faker
+pandas
+pdfplumber
+python-docx
+scipy
+joblib

@@ -1,0 +1,65 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.env
+.venv/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Data
+data/raw/
+data/processed/*.npz
+data/processed/*.npy
+data/processed/*.csv
+!data/processed/.gitkeep
+data/external/*.csv
+!data/external/skills_seed.csv   # keep your curated skill seed file
+
+# Models
+models/
+!models/.gitkeep
+
+# Docker
+*.pid
+*.tar
+*.bak
+deploy/docker/*.sh
+
+# Coverage / Testing
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+pytest_cache/
+.pytest_cache/
+
+# Build / Packaging
+dist/
+build/
+*.egg
+MANIFEST
+
+# Local overrides
+*.local
+*.secret
+*.bak

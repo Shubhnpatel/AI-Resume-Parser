@@ -1,0 +1,30 @@
+paths:
+  raw_data: data/raw
+  processed_data: data/processed
+  external_data: data/external
+  models_dir: models/
+  logs_dir: logs/
+
+taxonomy:
+  roles: ["data_scientist","ml_engineer","data_engineer","backend_engineer",
+          "frontend_engineer","devops_engineer","qa_engineer","product_manager",
+          "business_analyst","ui_ux_designer","mobile_engineer","support_engineer"]
+
+params:
+  max_vocab: 50000
+  ngram_range: [1,2]
+  test_size: 0.2
+  random_state: 42
+  shortlist_threshold: 0.72
+  retrieve_top_k: 200
+  rerank_top_k: 50
+  topn_return: 20
+
+filters:
+  must_have_skills: []
+  exclude_keywords: ["internship","school project"]
+
+runtime:
+  device: "auto"
+  batch_size: 32
+  num_workers: 4
